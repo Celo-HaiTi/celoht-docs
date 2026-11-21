@@ -12,7 +12,7 @@ Building practical platforms at the intersection of technology, financial access
 "GitHub" (https://github.com/Danmante) · 
 "X" (https://x.com/JohnnyDubic)
 
-</div>---
+</div>
 
 1. Professional Profile
 
